@@ -10,7 +10,7 @@ public summaries; see the [configuration guide](../README.md#configure-the-portf
 | `wip` | Usable but not ready yet. |
 | `tools` | Reusable libraries and practical utilities. |
 | `prototyping` | We are not there yet. |
-| `demo` | Abandoned proof of concepts. |
+| `demo` | Experiments and proofs of concept. |
 | `documentation` | Study guides, exercises and reference material. |
 | `unclassified` | No status assigned yet; the fallback for new repositories. |
 

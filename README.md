@@ -71,7 +71,7 @@ Valid statuses:
 - `wip` — usable but not ready yet.
 - `tools` — a reusable library or practical utility.
 - `prototyping` — we are not there yet.
-- `demo` — an abandoned proof of concept.
+- `demo` — an experiment or proof of concept.
 - `documentation` — study guides, exercises and reference material.
 - `unclassified` — status not yet chosen (the default).
 

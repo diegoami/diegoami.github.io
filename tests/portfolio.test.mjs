@@ -168,7 +168,10 @@ test("standalone tools have no fabricated repository links and extra links appea
 });
 
 test("hand-maintained subjects title the subcategories of a status group", async () => {
-  const site = await renderSite(config);
+  const fixture = structuredClone(config);
+  fixture.projects.knowclick.status = "wip";
+  fixture.projects.LangClick2027.status = "wip";
+  const site = await renderSite(fixture);
   const sectionOf = (status) => site.html().match(new RegExp(`id="sec-${status}"[\\s\\S]*?</section>`))[0];
   const group = (status, title) =>
     sectionOf(status).split("<h3>").slice(1).find((g) => g.startsWith(`${title}</h3>`));

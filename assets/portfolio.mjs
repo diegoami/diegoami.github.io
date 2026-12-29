@@ -4,7 +4,7 @@ export const CATEGORIES = [
   { id: "wip", title: "Work in progress", blurb: "Usable but not ready yet." },
   { id: "tools", title: "Libraries & tools", blurb: "Reusable libraries and practical utilities." },
   { id: "prototyping", title: "Prototyping...", blurb: "We are not there yet." },
-  { id: "demo", title: "Demos", blurb: "Abandoned proof of concepts." },
+  { id: "demo", title: "Demos", blurb: "Experiments and proofs of concept." },
   { id: "documentation", title: "Documentation & learning", blurb: "Study guides, practice exercises and reference material." },
   { id: "unclassified", title: "Unclassified", blurb: "Projects whose status has not been assigned yet." },
 ];

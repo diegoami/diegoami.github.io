@@ -618,7 +618,7 @@
       "liveLabel": "View illustrated design"
     },
     "malpaco": {
-      "status": "wip",
+      "status": "mature",
       "summary": "An island-conquest strategy game inspired by Isle Wars Pro, built in TypeScript.",
       "repositoryUrl": "https://github.com/diegoami/malpaco",
       "language": "TypeScript",
@@ -695,7 +695,7 @@
       "visible": false
     },
     "knowclick": {
-      "status": "wip",
+      "status": "demo",
       "summary": "Knowclick: technical knowledge by memory and practice, with pluggable subject packs.",
       "repositoryUrl": "https://github.com/diegoami/knowclick",
       "liveUrl": "https://diegoami.github.io/knowclick/",
@@ -711,7 +711,7 @@
       ]
     },
     "LangClick2027": {
-      "status": "wip",
+      "status": "demo",
       "summary": "Langclick: language-learning boards, lessons and quizzes, with browser-local progress.",
       "repositoryUrl": "https://github.com/diegoami/LangClick2027",
       "liveUrl": "https://diegoami.github.io/LangClick2027/",
