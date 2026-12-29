@@ -1,67 +1,64 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Projects and games by diegoami.">
-  <title>Projects by diegoami</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      font-family: system-ui, sans-serif;
-    }
-
-    main {
-      box-sizing: border-box;
-      max-width: 40rem;
-      margin: 0 auto;
-      padding: clamp(2rem, 10vw, 6rem) 1rem;
-    }
-
-    h1 {
-      font-size: clamp(2rem, 6vw, 3rem);
-      line-height: 1.15;
-      margin: 0 0 1.5rem;
-    }
-
-    ul {
-      display: grid;
-      gap: 0.75rem;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    a {
-      display: grid;
-      gap: 0.25rem;
-      padding: 1rem;
-      border: 1px solid;
-      border-radius: 0.6rem;
-      color: inherit;
-      text-decoration: none;
-    }
-
-    a strong {
-      text-decoration: underline;
-      text-underline-offset: 0.18em;
-    }
-
-    a:hover, a:focus-visible {
-      outline: 2px solid currentColor;
-      outline-offset: 2px;
-    }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>diegoami — Projects & Portfolio</title>
+  <meta name="description" content="A curated overview of open-source projects by diegoami: games, chess tooling, Crusader Kings utilities, AI/data pipelines, DevOps prep and developer tooling." />
+  <meta name="author" content="diegoami" />
+  <meta property="og:title" content="diegoami — Projects & Portfolio" />
+  <meta property="og:description" content="Curated open-source projects: games, chess tooling, Crusader Kings utilities, AI/data pipelines and developer tooling." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script>window.__SITE_MODE__ = "public";</script>
 </head>
 <body>
-  <main>
-    <h1>Projects by diegoami</h1>
-    <nav aria-label="Projects">
-      <ul>
-        <li><a href="/home/"><strong>Projects and portfolio</strong><span>Project catalogue, releases, and guides</span></a></li>
-        <li><a href="https://geoclick.net/"><strong>Geoclick</strong><span>Geography map quizzes</span></a></li>
-      </ul>
-    </nav>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="eyebrow">Portfolio</div>
+      <h1>Projects by @diegoami</h1>
+      <p class="lead">
+        Explore mature projects, work in progress, demos, libraries and tools: games, chess and
+        Crusader&nbsp;Kings tools, data &amp; AI pipelines and developer workflows.
+        Browse by status, or filter by language and tag.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="https://github.com/diegoami" target="_blank" rel="noopener">GitHub profile</a>
+        <a class="btn ghost" href="releases.html">Beta software releases</a>
+        <a class="btn ghost" href="guides/">Illustrated guides</a>
+      </div>
+      <div class="stats" id="stats"></div>
+      <nav class="stats" id="nav" style="margin-top:10px" aria-label="Project categories"></nav>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="wrap controls-inner">
+      <input id="search" type="search" placeholder="Search projects, tags, descriptions…" aria-label="Search projects" />
+      <select id="statusFilter" aria-label="Filter by project status"></select>
+      <select id="langFilter" aria-label="Filter by language"></select>
+      <select id="tagFilter" aria-label="Filter by tag"></select>
+      <select id="sortFilter" aria-label="Sort">
+        <option value="name">Sort: name</option>
+        <option value="pushed">Sort: recently updated</option>
+        <option value="stars">Sort: stars</option>
+      </select>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div id="app"></div>
   </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        Curated from <a href="https://github.com/diegoami" target="_blank" rel="noopener">github.com/diegoami</a>.
+        Built as a static page — see <a href="README.md">README</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js?v=20261107-groups"></script>
 </body>
 </html>
