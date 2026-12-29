@@ -313,8 +313,15 @@
       "summary": "A geography map quiz: test how well you know places around the world.",
       "curated": true,
       "featured": true,
-      "liveUrl": "https://diegoami.github.io/Geoclick2027/",
+      "liveUrl": "https://diegoami.github.io/geoclick2027-web/",
+      "liveLabel": "Play Geoclick on the web",
       "downloadUrl": "https://github.com/diegoami/Geoclick2027/releases/latest",
+      "extraLinks": [
+        {
+          "label": "Standalone browser app",
+          "url": "https://diegoami.github.io/Geoclick2027/"
+        }
+      ],
       "visible": true,
       "tags": [
         "geography",
