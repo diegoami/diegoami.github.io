@@ -1,4 +1,4 @@
-import { CATEGORIES, SECTION_TITLES, applyPortfolio } from "./portfolio.mjs?v=20261107-groups";
+import { CATEGORIES, SECTION_TITLES, applyPortfolio } from "./portfolio.mjs?v=20261229-statuses";
 
 (() => {
   "use strict";
