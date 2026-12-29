@@ -456,10 +456,10 @@
     "OpenIC2": {
       "status": "mature",
       "summary": "A faithful port of Imperial Conquest 2 for Windows and Linux. Requires the original game files.",
-      "repositoryUrl": "https://github.com/diegoami/OpenIC2",
-      "liveUrl": "https://github.com/diegoami/OpenIC2/blob/main/docs/playing.md",
+      "repositoryUrl": "https://github.com/opengameslab/OpenIC2",
+      "liveUrl": "https://github.com/opengameslab/OpenIC2/blob/main/docs/playing.md",
       "liveLabel": "How to play",
-      "downloadUrl": "https://github.com/diegoami/OpenIC2/releases",
+      "downloadUrl": "https://github.com/opengameslab/OpenIC2/releases",
       "language": "C#",
       "section": "games",
       "curated": true,
