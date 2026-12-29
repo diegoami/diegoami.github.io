@@ -175,7 +175,9 @@ Serve the repository root from GitHub Pages (Settings → Pages → branch `main
 The portfolio is published at [diegoami.github.io](https://diegoami.github.io/).
 The pages under `home/` forward legacy portfolio bookmarks to the corresponding
 root pages, including their query strings and fragments. The
-`Geoclick2027/` redirect forwards Geoclick bookmarks to OpenGamesLab.
+`Geoclick2027/` redirect forwards standalone app bookmarks to OpenGamesLab.
+`geoclick2027-web/` and `Geoclick2027-web/` forward to the separate
+[Geoclick website](https://geoclick.net/).
 
 ## Illustrated project destinations
 
