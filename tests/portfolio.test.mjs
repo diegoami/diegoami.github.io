@@ -165,6 +165,9 @@ test("standalone tools have no fabricated repository links and extra links appea
   assert.ok(!card.includes('href=""'));
   assert.ok(!card.includes(">Repository</a>"));
   assert.equal(site.html().split(">My chess games</a>").length - 1, 2);
+  const geoclick = await renderSite(config);
+  const geoclickCard = geoclick.html().match(/<article[^>]*data-name="Geoclick2027"[\s\S]*?<\/article>/)[0];
+  assert.equal(geoclickCard.split('href="https://diegoami.github.io/Geoclick2027/"').length - 1, 1);
 });
 
 test("hand-maintained subjects title the subcategories of a status group", async () => {

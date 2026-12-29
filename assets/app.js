@@ -1,4 +1,4 @@
-import { CATEGORIES, SECTION_TITLES, applyPortfolio } from "./portfolio.mjs?v=20261229-statuses";
+import { CATEGORIES, SECTION_TITLES, applyPortfolio } from "./portfolio.mjs?v=20261229-geoclick-web";
 
 (() => {
   "use strict";
@@ -57,7 +57,7 @@ import { CATEGORIES, SECTION_TITLES, applyPortfolio } from "./portfolio.mjs?v=20
     if (r.downloadUrl) out.push(`<a href="${esc(r.downloadUrl)}" target="_blank" rel="noopener">Downloads</a>`);
     if (r.repositoryUrl || r.links.repo)
       out.push(`<a href="${esc(r.repositoryUrl || r.links.repo)}" target="_blank" rel="noopener">Repository</a>`);
-    if (r.links.homepage && r.links.homepage !== live)
+    if (r.links.homepage && r.links.homepage !== live && !r.extraLinks?.some((link) => link.url === r.links.homepage))
       out.push(`<a href="${esc(r.links.homepage)}" target="_blank" rel="noopener">Homepage</a>`);
     for (const link of r.extraLinks || [])
       out.push(`<a href="${esc(link.url)}" target="_blank" rel="noopener">${esc(link.label)}</a>`);
