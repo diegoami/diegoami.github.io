@@ -1,0 +1,834 @@
+{
+  "version": 1,
+  "projects": {
+    "balloons-JS": {
+      "status": "mature",
+      "summary": "Baloncelli: a balloon-popping arcade game for the browser and Android.",
+      "curated": true,
+      "featured": false,
+      "liveUrl": "https://diegoami.github.io/balloons-JS/",
+      "downloadUrl": "https://github.com/diegoami/balloons-JS/releases/latest",
+      "visible": true,
+      "tags": [
+        "arcade",
+        "browser-game",
+        "android"
+      ],
+      "extraLinks": [
+        {
+          "label": "Shared scores on Netlify",
+          "url": "https://baloncelli.netlify.app/"
+        }
+      ]
+    },
+    "balloons-js-releases": {
+      "status": "unclassified",
+      "summary": "Baloncelli - Android downloads. Source code: https://github.com/diegoami/balloons-JS",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "bankdomain": {
+      "status": "unclassified",
+      "summary": "Project repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "boar_life": {
+      "status": "demo",
+      "summary": "Explore a low-poly forest as a wild boar, encounter wildlife and raise a family. A Godot game prototype.",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "language": "GDScript",
+      "tags": [
+        "godot",
+        "exploration",
+        "wildlife",
+        "prototype"
+      ]
+    },
+    "briscola-JS": {
+      "status": "unclassified",
+      "summary": "A simple web application allowing to play Briscola online",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "chessgamescollection": {
+      "status": "unclassified",
+      "summary": "A browsable collection of my chess games.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "ck_portrait_generator": {
+      "status": "unclassified",
+      "summary": "Generates Crusader Kings portrait assets.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "ck_wiki": {
+      "status": "unclassified",
+      "summary": "Publishes the Crusader Kings III chronicle wikis built by Ck-parser, with portraits and coats of arms.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "Ck-parser": {
+      "status": "unclassified",
+      "summary": "Parser for Crusader Kings III save files.",
+      "curated": true,
+      "featured": true,
+      "visible": false
+    },
+    "ck3-chronicle": {
+      "status": "tools",
+      "summary": "Turns Crusader Kings III save games into a wiki-style chronicle. Library, CLI, GitHub edition and desktop app.",
+      "curated": true,
+      "featured": true,
+      "visible": true,
+      "tags": [
+        "ck3",
+        "save-parser",
+        "wiki",
+        "python"
+      ],
+      "liveUrl": "https://diegoami.github.io/ck_wiki/",
+      "liveLabel": "Read example chronicle"
+    },
+    "ck3-scripts": {
+      "status": "unclassified",
+      "summary": "Python scripts to manage a Crusader Kings III playthrough history.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "ckad-prep": {
+      "status": "documentation",
+      "summary": "CKAD exam prep: tips, 176 kubectl drills, 88 runnable scenarios on a local kind cluster and two mock exams.",
+      "curated": true,
+      "featured": true,
+      "visible": true,
+      "tags": [
+        "kubernetes",
+        "ckad",
+        "study-guide",
+        "practice-exercises"
+      ]
+    },
+    "ckad-questions": {
+      "status": "unclassified",
+      "summary": "A set of exercises and solutions to prepare for the Certified Kubernetes Application Developer exam by Cloud Native Computing Foundation.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_boundingboxes": {
+      "status": "unclassified",
+      "summary": "Python repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_chessgames": {
+      "status": "unclassified",
+      "summary": "Scripts for collecting and processing chess games.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "DA_dataengineer_capstone": {
+      "status": "unclassified",
+      "summary": "Python repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_DS_Pipelines": {
+      "status": "unclassified",
+      "summary": "Jupyter Notebook repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_FAQS": {
+      "status": "unclassified",
+      "summary": "Python repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_kaggle": {
+      "status": "unclassified",
+      "summary": "Jupyter Notebook repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_ML_Capstone": {
+      "status": "unclassified",
+      "summary": "Automatic splitting of videos in sequences",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_queueapp": {
+      "status": "unclassified",
+      "summary": "TypeScript repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_split_youtube_frames_s3": {
+      "status": "unclassified",
+      "summary": "Project to split videos in frames and saves them to S3",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_tensorflow_for_letsplay": {
+      "status": "unclassified",
+      "summary": "Using tensorflow to identify scenes in youtube let's play videos",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA_yelp_sentiment_analysis": {
+      "status": "unclassified",
+      "summary": "Python repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "DA-youtube-scripts": {
+      "status": "unclassified",
+      "summary": "Youtube scripts collection",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "diego_bot": {
+      "status": "unclassified",
+      "summary": "Python repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "diego_bot_rct": {
+      "status": "unclassified",
+      "summary": "Frontend for the diego-bot",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "Diplado": {
+      "status": "unclassified",
+      "summary": "Diplomacy adjacency/board helper in Python.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "diplomacy-plus-for-warband": {
+      "status": "unclassified",
+      "summary": "Diplomacy variant tooling for Mount & Blade Warband.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "discola-PAS": {
+      "status": "unclassified",
+      "summary": "Discola card/board game implementation in Pascal.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "discola-releases": {
+      "status": "unclassified",
+      "summary": "Discola - Android downloads and rules. Source code: https://github.com/diegoami/discola-web",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "discola-web": {
+      "status": "mature",
+      "summary": "Play two-player Briscola in your browser, a web port of the original Discola game.",
+      "curated": true,
+      "featured": false,
+      "liveUrl": "https://diegoami.github.io/discola-web/",
+      "downloadUrl": "https://github.com/diegoami/discola-web/releases/latest",
+      "visible": true,
+      "tags": [
+        "card-game",
+        "briscola",
+        "browser-game"
+      ]
+    },
+    "dsretreat": {
+      "status": "unclassified",
+      "summary": "Jupyter Notebook repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "EXT_TimeSeries_Predict": {
+      "status": "unclassified",
+      "summary": "Python repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "flashpair-delphi": {
+      "status": "unclassified",
+      "summary": "Delphi card game experiment (Flash Pair).",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "ftc-proj-delphi5": {
+      "status": "unclassified",
+      "summary": "Delphi 5 project from the FTC era.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "game-archaeologist": {
+      "status": "unclassified",
+      "summary": "A method for evidence-backed behavioural specifications of old computer and arcade games: controlled experiments on the original, independently reviewed findings.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "geoclick-releases": {
+      "status": "unclassified",
+      "summary": "Geoclick - Windows and Android downloads. Play in the browser: https://geoclick.netlify.app/ - Source code: https://github.com/diegoami/Geoclick2027",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "Geoclick2027": {
+      "status": "mature",
+      "summary": "A geography map quiz: test how well you know places around the world.",
+      "curated": true,
+      "featured": true,
+      "liveUrl": "https://diegoami.github.io/Geoclick2027/",
+      "downloadUrl": "https://github.com/diegoami/Geoclick2027/releases/latest",
+      "visible": true,
+      "tags": [
+        "geography",
+        "quiz",
+        "browser-game"
+      ]
+    },
+    "harness_imperial": {
+      "status": "unclassified",
+      "summary": "A small harness for building software with Claude Code and OpenCode together: Claude plans and reviews, OpenCode implements through one watched runner.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "harness_prompts": {
+      "status": "unclassified",
+      "summary": "Prompt library backing the harness workflow.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "harness_template": {
+      "status": "unclassified",
+      "summary": "Reusable agentic engineering workflow template (review process, tooling, docs).",
+      "curated": true,
+      "featured": true,
+      "visible": false
+    },
+    "ic2-conquest": {
+      "status": "unclassified",
+      "summary": "A bot that plays the original Imperial Conquest 2 headless under Wine, searching for map-dominating strategies and recording what each mechanic does.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "imp_conquest_fixtures": {
+      "status": "unclassified",
+      "summary": "Test fixtures extracted from Imperial Conquest 2.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "imperial_conquest_2": {
+      "status": "wip",
+      "summary": "Open reimplementation in C# of the 1996 strategy game Imperial Conquest 2.",
+      "curated": true,
+      "featured": true,
+      "visible": true,
+      "tags": [
+        "strategy-game",
+        "reimplementation",
+        "csharp"
+      ],
+      "liveUrl": "https://diegoami.github.io/guides/imperial-conquest-2/",
+      "liveLabel": "Read manual · v0.6.2"
+    },
+    "imperial-conquest-2-research": {
+      "status": "unclassified",
+      "summary": "Reverse-engineering research on Imperial Conquest 2 (1996): save/DAT format, decompiled formulas, evidence-based reports.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "itil4": {
+      "status": "documentation",
+      "summary": "ITIL 4 Foundation study notes, chapter drills, practice questions and two mock exams.",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "itil",
+        "service-management",
+        "study-guide",
+        "practice-exercises"
+      ]
+    },
+    "JS_FE_musicblogs": {
+      "status": "unclassified",
+      "summary": "Source for http://www.europoplyrics.com",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "JS_musicblogs": {
+      "status": "unclassified",
+      "summary": "JavaScript repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "lynxsupercluster_thumbnails": {
+      "status": "unclassified",
+      "summary": "Generated thumbnail image sets for the thumbnail generator.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "lynxupercluster_thumbnailgenerator": {
+      "status": "unclassified",
+      "summary": "Python script that turns one image into a series of numbered, resized PNG thumbnails from a YAML config.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "MyWebSite": {
+      "status": "unclassified",
+      "summary": "Personal website (Astro).",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "newscollection2027": {
+      "status": "mature",
+      "summary": "Collects technology news and groups coverage of the same story across different outlets.",
+      "curated": true,
+      "featured": true,
+      "liveUrl": "https://diegoami.github.io/newscollection2027/",
+      "visible": true,
+      "tags": [
+        "news",
+        "scraping",
+        "python"
+      ]
+    },
+    "newscollection2027-data": {
+      "status": "unclassified",
+      "summary": "Data companion repository for newscollection2027.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "opencode-mcp-tool": {
+      "status": "unclassified",
+      "summary": "Project repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "opencode-session-browser": {
+      "status": "tools",
+      "summary": "Read-only, local, dependency-free (Python standard library) browser for every OpenCode session stored on your machine.",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "opencode",
+        "developer-tools",
+        "session-history",
+        "python"
+      ]
+    },
+    "oravitsa": {
+      "status": "prototyping",
+      "summary": "A forest exploration and foraging prototype with wildlife, paths and discoveries.",
+      "curated": true,
+      "featured": false,
+      "language": "GDScript",
+      "visible": true,
+      "tags": [
+        "godot",
+        "exploration",
+        "prototype"
+      ],
+      "liveUrl": "https://diegoami.github.io/oravitsa/",
+      "extraLinks": [
+        {
+          "label": "Illustrated guide",
+          "url": "https://diegoami.github.io/guides/oravitsa/"
+        }
+      ],
+      "section": ""
+    },
+    "pgn-postmortem": {
+      "status": "tools",
+      "summary": "Static, GitHub-browsable chess postmortems: Stockfish-detected mistakes, refutation lines, board diagrams and opening-theory deviations.",
+      "curated": true,
+      "featured": true,
+      "visible": true,
+      "tags": [
+        "chess",
+        "analysis",
+        "stockfish",
+        "python"
+      ],
+      "extraLinks": [
+        {
+          "label": "My chess games",
+          "url": "https://diegoami.github.io/chessgamescollection/"
+        }
+      ]
+    },
+    "public-project": {
+      "status": "unclassified",
+      "summary": "Project repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "RE-imperial-conquest-2": {
+      "status": "unclassified",
+      "summary": "Reverse-engineering research on Imperial Conquest 2 (1996 Delphi 4X game): file formats, decompiled game logic, and the tooling used to recover them.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "Scopetta": {
+      "status": "mature",
+      "summary": "Play Italian Scopa in your browser.",
+      "curated": true,
+      "featured": true,
+      "liveUrl": "https://diegoami.github.io/Scopetta/",
+      "downloadUrl": "https://github.com/diegoami/Scopetta/releases/latest",
+      "visible": true,
+      "tags": [
+        "card-game",
+        "scopa",
+        "browser-game"
+      ]
+    },
+    "scopetta-releases": {
+      "status": "unclassified",
+      "summary": "Scopetta - Android downloads. Source code: https://github.com/diegoami/Scopetta",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "ShellWindowObserver": {
+      "status": "unclassified",
+      "summary": "Windows tool that observes shell window activity.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "Srt2html": {
+      "status": "tools",
+      "summary": "Converts SRT subtitle files into styled HTML pages.",
+      "curated": true,
+      "featured": true,
+      "visible": true,
+      "tags": [
+        "subtitles",
+        "html",
+        "conversion"
+      ]
+    },
+    "Tressette": {
+      "status": "mature",
+      "summary": "Play two-player Tressette in your browser with a choice of card decks.",
+      "curated": true,
+      "featured": false,
+      "liveUrl": "https://diegoami.github.io/Tressette/",
+      "downloadUrl": "https://github.com/diegoami/Tressette/releases/latest",
+      "visible": true,
+      "tags": [
+        "card-game",
+        "tressette",
+        "browser-game"
+      ]
+    },
+    "tressette-releases": {
+      "status": "unclassified",
+      "summary": "Tressette - Android downloads and rules. Source code: https://github.com/diegoami/Tressette",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "video_merger": {
+      "status": "unclassified",
+      "summary": "Python repository.",
+      "curated": false,
+      "featured": false,
+      "visible": false
+    },
+    "youtube3": {
+      "status": "tools",
+      "summary": "YouTube tooling / experiments in Python.",
+      "curated": true,
+      "featured": true,
+      "visible": true,
+      "tags": [
+        "youtube",
+        "media",
+        "python"
+      ]
+    },
+    "goal2": {
+      "status": "wip",
+      "summary": "A faithful rebuild of Goal (1993), alongside a World Cup bot.",
+      "repositoryUrl": "https://github.com/diegoami/goal2",
+      "language": "Python",
+      "section": "games",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "football",
+        "reimplementation",
+        "python"
+      ],
+      "liveUrl": "https://diegoami.github.io/guides/goal2/",
+      "liveLabel": "View illustrated design"
+    },
+    "malpaco": {
+      "status": "wip",
+      "summary": "An island-conquest strategy game inspired by Isle Wars Pro, built in TypeScript.",
+      "repositoryUrl": "https://github.com/diegoami/malpaco",
+      "language": "TypeScript",
+      "section": "games",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "strategy-game",
+        "typescript"
+      ],
+      "liveUrl": "https://diegoami.github.io/malpaco/",
+      "downloadUrl": "https://github.com/diegoami/malpaco/releases/latest"
+    },
+    "cerea-vice": {
+      "status": "prototyping",
+      "summary": "Learn real streets by driving a taxi, reading signs and using a paper atlas.",
+      "repositoryUrl": "https://github.com/diegoami/cerea-vice",
+      "language": "TypeScript",
+      "section": "",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "driving",
+        "navigation",
+        "prototype"
+      ],
+      "liveUrl": "https://diegoami.github.io/cerea-vice/",
+      "extraLinks": [
+        {
+          "label": "Illustrated guide",
+          "url": "https://diegoami.github.io/guides/cerea-vice/"
+        }
+      ]
+    },
+    "Quota tracker": {
+      "standalone": true,
+      "status": "tools",
+      "visible": true,
+      "curated": true,
+      "featured": false,
+      "summary": "Monitor AI-provider usage, remaining subscription quotas and reset times in one place.",
+      "language": "Python",
+      "section": "devtools",
+      "tags": [
+        "developer-tools",
+        "ai",
+        "usage-tracking",
+        "python"
+      ]
+    },
+    "voice-teacher": {
+      "status": "demo",
+      "summary": "A spoken-lesson engine for reactivating a language learnt earlier: guided voice lessons with recall practice, coverage tracking and a weak-point queue. Proofs of concept, not yet a product.",
+      "repositoryUrl": "https://github.com/diegoami/voice-teacher",
+      "language": "Python",
+      "section": "language-learning",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "language-learning",
+        "voice",
+        "prototype",
+        "python"
+      ]
+    },
+    "home": {
+      "status": "unclassified",
+      "summary": "The home page for my projects and playable web apps.",
+      "curated": true,
+      "featured": false,
+      "visible": false
+    },
+    "knowclick": {
+      "status": "wip",
+      "summary": "Knowclick: technical knowledge by memory and practice, with pluggable subject packs.",
+      "repositoryUrl": "https://github.com/diegoami/knowclick",
+      "liveUrl": "https://diegoami.github.io/knowclick/",
+      "language": "TypeScript",
+      "section": "learning",
+      "visible": true,
+      "curated": true,
+      "featured": false,
+      "tags": [
+        "learning",
+        "quiz",
+        "certification"
+      ]
+    },
+    "LangClick2027": {
+      "status": "wip",
+      "summary": "Langclick: language-learning boards, lessons and quizzes, with browser-local progress.",
+      "repositoryUrl": "https://github.com/diegoami/LangClick2027",
+      "liveUrl": "https://diegoami.github.io/LangClick2027/",
+      "language": "TypeScript",
+      "section": "learning",
+      "visible": true,
+      "curated": true,
+      "featured": false,
+      "tags": [
+        "language-learning",
+        "quiz",
+        "svelte"
+      ]
+    },
+    "neo-angband-tracker": {
+      "status": "prototyping",
+      "summary": "A faithful but moddable port of Angband, playable almost anywhere, and the tracker for defects in the original C Borg, the game and the Neo engine.",
+      "repositoryUrl": "https://github.com/diegoami/neo-angband-tracker",
+      "language": "TypeScript",
+      "section": "angband",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "liveUrl": "https://diegoami.github.io/neo-angband-tracker/",
+      "tags": [
+        "angband",
+        "roguelike"
+      ]
+    },
+    "better-borg-c": {
+      "status": "prototyping",
+      "summary": "A native C Angband/Borg consumer that adopts, integrates and tests verified bug fixes in a playable C derivative.",
+      "repositoryUrl": "https://github.com/diegoami/better-borg-c",
+      "language": "C",
+      "section": "angband",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "angband",
+        "roguelike"
+      ]
+    },
+    "borg-rs": {
+      "status": "prototyping",
+      "summary": "A faithful Rust port of the Angband Borg, verified by a byte-identical keypress stream against the C Borg for the same seed.",
+      "repositoryUrl": "https://github.com/diegoami/borg-rs",
+      "language": "Rust",
+      "section": "angband",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "angband",
+        "roguelike"
+      ]
+    },
+    "neo-angband-borg-mod-tracker": {
+      "status": "prototyping",
+      "summary": "The Borg for Neo Angband as a mod rather than in core: a repair fork that owns upstream port-defect trackers, reproductions and isolated proposals.",
+      "repositoryUrl": "https://github.com/diegoami/neo-angband-borg-mod-tracker",
+      "language": "TypeScript",
+      "section": "angband",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "angband",
+        "roguelike"
+      ]
+    },
+    "mandos": {
+      "status": "prototyping",
+      "summary": "A bug-fix consumer for the Neo Angband Borg: it adopts verified port and engine corrections and translates applicable C fixes into its TypeScript derivative.",
+      "repositoryUrl": "https://github.com/diegoami/mandos",
+      "language": "TypeScript",
+      "section": "angband",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "angband",
+        "roguelike"
+      ]
+    },
+    "totengine": {
+      "status": "prototyping",
+      "summary": "A from-scratch engine that recreates Civilization II: Test of Time: it reads the original data files, plays its scenarios, and is checked against the original game as an oracle.",
+      "repositoryUrl": "https://github.com/diegoami/totengine",
+      "language": "Rust",
+      "section": "",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "downloadUrl": "https://github.com/diegoami/totengine/releases/latest",
+      "tags": [
+        "civ2",
+        "game-engine",
+        "prototype",
+        "rust"
+      ]
+    },
+    "onenil": {
+      "status": "prototyping",
+      "summary": "A faithful rebuild of One-Nil (Wizard, 1995/96), the football club manager, in Rust and checked against the original through a Python harness.",
+      "repositoryUrl": "https://github.com/diegoami/onenil",
+      "language": "Rust",
+      "section": "",
+      "curated": true,
+      "featured": false,
+      "visible": true,
+      "tags": [
+        "onenil",
+        "game-engine",
+        "prototype",
+        "rust"
+      ]
+    }
+  }
+}
