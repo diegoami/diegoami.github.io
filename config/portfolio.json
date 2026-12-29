@@ -645,7 +645,7 @@
     "malpaco": {
       "status": "mature",
       "summary": "An island-conquest strategy game inspired by Isle Wars Pro, built in TypeScript.",
-      "repositoryUrl": "https://github.com/diegoami/malpaco",
+      "repositoryUrl": "https://github.com/opengameslab/malpaco",
       "language": "TypeScript",
       "section": "games",
       "curated": true,
@@ -655,8 +655,8 @@
         "strategy-game",
         "typescript"
       ],
-      "liveUrl": "https://diegoami.github.io/malpaco/",
-      "downloadUrl": "https://github.com/diegoami/malpaco/releases/latest"
+      "liveUrl": "https://opengameslab.com/malpaco/",
+      "downloadUrl": "https://github.com/opengameslab/malpaco/releases/latest"
     },
     "cerea-vice": {
       "status": "prototyping",
