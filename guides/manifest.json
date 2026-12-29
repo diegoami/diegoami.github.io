@@ -70,20 +70,18 @@
   },
   {
     "slug": "imperial-conquest-2",
-    "title": "Imperial Conquest 2 — illustrated manual",
-    "kind": "Versioned manual · v0.6.2",
-    "summary": "Installation, strategic turns, battles, diplomacy and saves for the documented v0.6.2 native build.",
+    "title": "Open Imperial Conquest — illustrated manual",
+    "kind": "Player guide · v0.14.0",
+    "summary": "Start a campaign in your browser or on Windows, command Rome in Italy, fight on the tactical board and watch the Strategist.",
     "sourceRepo": "imperial_conquest_2",
-    "sourceRef": "36ab15ec80beabd16bea0f64bab54adf16e34e32",
-    "sourcePath": "docs/investigations/v062-user-manual.md",
+    "sourceRef": "1f7b3c63a423e7042028add4e2bc07492be63f96",
+    "sourcePath": "README.md",
     "imageMap": {
-      "v062-usability/new-game.png": "images/new-game.png",
-      "v062-usability/strategic-screen.png": "images/strategic-screen.png",
-      "v062-usability/recruit.png": "images/recruit.png",
-      "v062-usability/tactical-battle.png": "images/tactical-battle.png",
-      "v062-usability/battle-ended.png": "images/battle-ended.png",
-      "v062-usability/diplomacy.png": "images/diplomacy.png"
+      "campaigns.png": "images/campaigns.png",
+      "italy.png": "images/italy.png",
+      "observer.png": "images/observer.png"
     },
-    "notice": "This manual and its screenshots document v0.6.2. Later builds can have different screens and controls."
+    "notice": "The screenshots show the v0.14.0 browser build. Desktop menu instructions are marked separately.",
+    "playUrl": "https://diegoami.github.io/imperial_conquest_2/play/?play=1"
   }
 ]
