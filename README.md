@@ -181,7 +181,7 @@ root pages, including their query strings and fragments. The
 
 The first four illustrated destinations live under `guides/`: Cerea Vice and
 Oravitsa player guides, Goal2's screen design, and Imperial Conquest 2's
-versioned v0.6.2 manual. Cards use explicit action labels so a design or manual
+versioned v0.14.0 manual. Cards use explicit action labels so a design or manual
 is not presented as a playable application. The other project links are unchanged.
 
 Edit `guides/<project>/guide.md` and the shared `guides/manifest.json`, then run

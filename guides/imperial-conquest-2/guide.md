@@ -1,263 +1,102 @@
+## Start playing
 
-2026-10-20 · tested on tag `v0.6.2` (commit `4253d8a`) · [#1280](https://github.com/diegoami/imperial_conquest_2/issues/1280)
+[Play in your browser](https://diegoami.github.io/imperial_conquest_2/play/?play=1) or [download the v0.14.0 Windows prerelease](https://github.com/diegoami/imperial_conquest_2/releases/tag/v0.14.0). Both include the game data. You can play without the original game, Godot or a development kit.
 
-How to install, start and play Imperial Conquest 2 v0.6.2 ("Readable battles and local diagnostics"), written from a real play session of the tagged build. The usability test is in [v062-usability-test.md](v062-usability-test.md).
+- **Browser.** If a demo is running, choose **Play a campaign**. Choose a campaign card, select your **Nation** and press **Begin**. To watch first, choose **Watch Strategist demo**.
+- **Windows x64.** Run the **setup.exe** installer and start the game from its shortcut. For a portable copy, extract the entire **windows-x64.zip** to a folder, keep its files together and launch the game there. Choose **New Game** to play or **Watch Strategist** to observe.
 
-## Getting started
+![The campaign chooser and nation selector in the browser](campaigns.png)
 
-v0.6.2 runs from source: you need the .NET 10 SDK and Godot 4.7.2 **.NET edition** (the standard Godot build cannot run C#). No files from the original 1996 game are needed; the game reads the shipped data under `data/`.
+## Your first turn as Rome
 
-1. Install the .NET 10 SDK.
-2. Download Godot 4.7.2 .NET: `Godot_v4.7.2-stable_mono_win64.zip` on Windows, `Godot_v4.7.2-stable_mono_linux_x86_64.zip` on Linux. Unzip it anywhere. On Windows use the `_console.exe`, which prints errors to the terminal.
-3. Get the release: `git checkout v0.6.2`.
-4. Build both projects from the repository root (the Godot project is not part of `IC2.sln`, so build it separately, and again after every pull):
-   1. `dotnet build IC2.sln`
-   2. `dotnet build godot/IC2.MapViewer.csproj`
-5. First run only, import the assets: `godot --headless --path godot --import`
-6. Start the game: `godot --path godot` (on Windows, the full path to the `_console.exe`).
+Choose **Italy, 500 BC** and **Rome**. The second Italy card adds barbarian arrivals. On the first card you start with 21 of 231 cities. Your capital is Roma. You have one army, no fleet and 900 talents. You are already at war with the Etruscans. The goal is to own every city by 460 BC.
 
-Alternatively, open `godot/project.godot` in the Godot editor and press **Play** (F5); the editor compiles the C# itself.
+![Rome at the opening of Italy, 500 BC](italy.png)
 
-**Packaged build.** `pwsh scripts/package.ps1` exports a self-contained Windows build to `rendered\export\ic2\`; start `game\IC2.MapViewer.exe` there. It needs neither Godot nor .NET on the playing machine, but building it needs the Godot 4.7.2 .NET export templates.
+1. Select Roma and look at its garrison, supplies and recruitment options. On the browser’s **Realm** panel, use **Show** beside the idle army to find it. Check your balance sheet before committing to a large unit. Its wages continue after training ends.
+2. Select your army. Check troops, supplies, movement and the allegiance of nearby cities. Move towards a target you can supply. Keep a way back to a friendly city.
+3. Check relations with the neighbours on your route. A declaration of war can bring in an ally. Trade can help fund your army while another front stays quiet.
+4. Save before ending the turn. Read the news when control returns. Look for changes in nearby ownership and the arrival of trained units.
 
-**Terminal version.** The same engine plays in a console: `dotnet run --project src/IC2.Cli -- --scenario classical-mediterranean --seat rome`. Type `help` for its commands. It is useful for long or scripted games.
+## Choose a campaign
 
-## Starting a game
+The 20 browser choices include different rules for the same geography. **Desktop Classical** uses the large 334-city map. The three other 270 BC choices use a 158-city map. Pick the matching campaign when exchanging saves.
 
-The main menu has **New Game**, **Load**, **Settings** and **Quit** (Quit exits at once, without asking). A new game takes two screens.
+| Campaign | Nations | Cities | Goal or deadline |
+| --- | ---: | ---: | --- |
+| Desktop Classical Faithful | 16 | 334 | 250 BC |
+| Desktop Classical Improved | 16 | 334 | Domination · 100 turns |
+| Classical Mediterranean, 270 BC | 15 | 158 | 250 BC |
+| Classical Faithful, 270 BC | 15 | 158 | 250 BC |
+| Classical Improved, 270 BC | 15 | 158 | Domination · 100 turns |
+| Mediterranean, 431 BC | 15 | 142 | 411 BC |
+| Mediterranean, 280 BC | 15 | 159 | 260 BC |
+| Mediterranean, 218 BC | 15 | 167 | 198 BC |
+| Near East, c1350 BC | 12 | 109 | 1330 BC |
+| Near East, c750 BC | 15 | 107 | 730 BC |
+| Persia, 550 BC | 15 | 94 | 530 BC |
+| Persia, 480 BC | 15 | 132 | 460 BC |
+| Diadochi, 323 BC | 15 | 142 | 303 BC |
+| Diadochi, 301 BC | 15 | 146 | 281 BC |
+| India, 325 BC | 15 | 65 | 305 BC |
+| India, 185 BC | 15 | 75 | 165 BC |
+| China, 350 BC | 15 | 74 | 330 BC |
+| China, 230 BC | 11 | 79 | 210 BC |
+| Italy, 500 BC | 12 | 231 | 460 BC |
+| Italy, 500 BC — barbarian arrivals | 12 | 231 | 460 BC |
 
-**1. Choose a ruleset.** Click a card, then **Continue**. Each card is tied to one scenario, the Mediterranean in 270 BC with 16 nations.
+**Total conquest** applies to every row with a date. Take every city before time runs out. **Domination** also awards a win if you hold at least one city, have at least one declared enemy and no declared enemy holds any city. Peace with everyone alone cannot win the game. Losing control of your nation can end your campaign even while it still owns cities.
 
-|  | Classical Faithful (default) | Improved |
-| --- | --- | --- |
-| Goal | Total conquest: hold every city on the map | Domination: hold every city of every nation you are at war with |
-| A beaten army or fleet | Is destroyed | Survives at reduced strength and scatters |
-| Human vs AI | The original's unequal seat rules | The same rules for every seat |
-| Money | Each army and fleet has its own purse | One central treasury |
-| Recruiting into debt | Allowed | Refused |
-| Original bugs | Two known bugs reproduced | Fixed |
+## Campaign map and orders
 
-**2. Choose your nation and the AI.** Pick a nation under **Play as**: Rome, Carthage, Seleucid, Ptolemaic, Macedonia, Numidia, Gaul, Greece, Celtiberia, Illyria, Dacia, Bithynia, Galatia, Armenia, Media or Thracia. Every other nation is played by the computer. Three sliders set the AI personality for all of them:
+Drag the map to pan. Select a city, army or fleet to see what it can do. On desktop, use the mouse wheel to zoom and click the overview map to jump to a different region. If an order is unavailable, check ownership, remaining movement, distance and diplomatic relations.
 
-- **Aggression**: how much stronger the AI must be before it attacks.
-- **Expansion drive**: has no effect under Classical Faithful in v0.6.2.
-- **Loyalty to alliances**: recorded but not used in v0.6.2.
-
-Press **Start Game**. There is no choice of seed, difficulty or game length, and only one human player per new game.
-
-![The New Game ruleset chooser](v062-usability/new-game.png)
-
-## The game screen
-
-The strategic screen is the map with everything you need around it. Below, Rome's army-1 is selected in central Italy.
-
-![The strategic screen with an army selected](v062-usability/strategic-screen.png)
-
-| Area | Where | What it does |
-| --- | --- | --- |
-| Menu bar | Top line | File, Game, Strategy, Nations, Area map, Unit map, Help. |
-| Main toolbar | Under the menus | Open, Save, **End turn** (hourglass), then the six Strategy screens: News, International relations, Taxation, Balance sheet, Recruit unit, Build fleet. Hover an icon for its name. |
-| Nation swatches | Right of the toolbar | One coloured square per nation, plus **All**. Picks the nation the side panel and minimap describe. Purple is Rome. |
-| Order strip | Second toolbar row, only while something of yours is selected | The orders for that army (7), fleet (6) or city (Fortify), and **Cancel selection**. The map moves down a little when it appears. |
-| Top bar | Above the map | Date and turn ("Week 3, 270 BC (turn 1)"), the nation you play, and save messages. While units move after End turn it shows **Skip** and **Fast**. |
-| Map | Centre | Cities are framed squares in the owner's colour with a glyph; armies are smaller squares. No names are shown on the map. |
-| » / « | Thin bar right of the map | Hides or shows the side column (also **F12**). |
-| Side-panel icons | Right column, top | Twelve buttons: Show cities, capital, armies, fleets, all; mercenaries by type (light/heavy infantry, archers, light/heavy cavalry, all); Find a city. They highlight on the **minimap**, not the main map. |
-| Minimap | Under the icons | The whole world; the yellow box is your view. Click it to jump there. |
-| Context panel | Right column, bottom | Details of what you clicked: nation overview, city, army or fleet. Information only; orders are in the menus and the order strip. |
-| Status lines | Under the map | The outcome of your last order and of the computer's turns ("army-1 moved from (120,53) to (119,50), spending 3 of 8 moves."). Refusals appear here too. |
-| News panel | Bottom, when opened | Strategy → News. Close it with **Dismiss**. |
-
-## Playing a turn
-
-A turn is two weeks. You give orders to your armies, fleets and cities in any order, then press **End turn**; the computer then plays every other nation, and you start the next turn.
-
-**Find your forces.** Zoom in first: markers are only about 5 px wide at the opening zoom. Roll the mouse wheel over the area you want and drag with the left button to pan. **Area map → Find a city** (or the magnifier icon) centres the map on any city chosen by nation. **Show armies** marks your armies on the minimap.
-
-**Select.** Left-click one of your markers. The context panel shows its details and the order strip shows what it can do. Right-clicking a city shows the mercenaries on offer there, without changing your selection.
-
-**Move.** With an army selected, left-click any land tile. The army walks there in a straight line, paying the terrain's cost in moves:
-
-| Terrain | Plain | Desert | Forest | Mountains | River | Calm sea | Rough sea |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Moves per tile | 1 | 1 | 2 | 4 | 4 | 1 | 3 |
-
-It stops short if it runs out of moves, or at any marker in its path, and stays selected while it has moves left. An army has 5–10 moves a turn: fewer when it is large, one fewer when its supply is below 10%. Fleets sail the same way on sea tiles.
-
-> Careful: a left-click on empty ground always means "move". If you miss a marker you meant to select, the army you had selected marches there at once, and there is no undo. Clear the selection with **Esc** or **Shift+X** before clicking somewhere new.
-
-**Attack.** Move next to the target (including diagonally) with at least one move left, then left-click it:
-
-- army on an enemy army: a field battle (see Battles);
-- army on an enemy city: a siege;
-- fleet on an enemy fleet: a sea battle.
-
-If you are not at war with the target, the game asks "Are you sure you want to attack… ?", and **Yes** declares war.
-
-**Embark and land.** Click a selected army onto your own empty fleet next to it to board; select the fleet, sail, and click a land tile next to it to land.
-
-**End the turn.** Press the hourglass or **Game → End turn**. If an army or fleet needs supplies, repairs or pay, an **End turn ?** box lists the problems: **Make more moves** returns to the map, **End turn** carries on. Then the computer's moves play on the map (**Skip** or **Fast** in the top bar), and reports open one at a time: battles you fought, other nations' battles, peace offers and diplomatic notices. Close each one to reach your next turn.
-
-## Orders reference
-
-Every order takes effect the moment you confirm it; Cancel in a dialog does not undo an order already given in it. If nothing suitable is selected, the game says "Select one of your armies/fleets/cities first."
-
-**Strategy menu (nation-wide)**
-
-| Order | What it does |
+| Task | How to do it |
 | --- | --- |
-| News | Opens the news log at the bottom of the screen. |
-| International relations | Declare war, make peace, ally or trade with each nation (see Diplomacy). |
-| Taxation | Slider from 0% to 40%; shows the income now and at the new rate. Higher tax costs unity (see Rules). |
-| Balance sheet | Revenue (taxes, tribute, trade), spending (administration, fleets, recruits, regulars, mercenaries), treasury ("Balance") and debt limit. |
-| Recruit unit | Pick a city and a unit type, set the troops (from a fifth of a full battalion up to a full one, in steps of 100) and press **Recruit unit**. Training takes weeks; a finished unit shows "ready". Select it and press **Mobilize** to send it to a nearby army or form a new army beside the city. **Disband** cancels a slot (the money is lost). Only the capital, or a town with fortification of at least 75%, can take new recruits. |
-| Build fleet | 10 to 100 ships at 10 talents each; the game picks the port ("The fleet will be built at Pisae"). Upkeep is 3 talents per ship per quarter; each ship carries 500 troops. |
+| Move | Select your army or fleet, then choose its destination. Check the terrain and leave movement for boarding if you intend to sail. |
+| Train regulars | Choose a recruiting city, unit type and troop count. Once training finishes, bring an army to collect the unit. Check both the 20-unit and 100,000-man limits. |
+| Hire mercenaries | Check offers near cities. In Classical Faithful, put money in the hiring army’s purse before quarterly pay falls due. Unpaid mercenaries may leave even if the treasury is full. |
+| Reorganize | Bring armies alongside each other to transfer units or join. Split off a detachment only if it can stand on its own. |
+| Supply | Check food before leaving friendly territory. Use a nearby city or fleet to replenish an army. Desktop also lets you return surplus supplies to your own providers. |
+| Cross water | Check ship capacity and supplies before moving the army to the coast. Bring the fleet alongside, board while the army still has movement, then sail to a suitable landing square. |
+| Attack a city | Move alongside a hostile city and besiege it. Archers count triple against towns. Consider whether the army can withstand a counterattack after the siege. |
 
-![Army recruits: Rome's training slots](v062-usability/recruit.png)
+## Money and diplomacy
 
-**Army orders (Unit map → Army, or the order strip)**
+Use **Balance sheet** to compare revenue with pay, administration and fleet costs. Check the next quarter before raising another army. A tax increase can cover wages but hurt unity. When towns start defecting, check loyalty and nearby enemies before extending the front.
 
-| Order | What it does |
-| --- | --- |
-| Supply army | Take supply (10 t or 100 t at a time) from a city or fleet within one tile: free from your own, 1 talent per 5 t from a friendly foreign city. Also moves money between the army purse and the treasury or a fleet (purse cap 1,000). |
-| Recruit mercenaries | Hire a mercenary unit offered at the city next to the army. Paid from the army's purse each quarter; unpaid mercenaries desert. Not possible above 20 units. |
-| Transfer unit | Swap units, supply and money with your army on the next tile (the game picks the partner). |
-| Split army | Move some units, supply and money into a new army on free land beside it (needs 2+ units). |
-| Join armies | Merge with your army on the next tile. |
-| Change units | Rename, split, join or disband individual units. |
-| Disband army | Dissolve the army (asks first). |
+On desktop, open **Strategy → International relations**. Look for allies of the prospective enemy before declaring war. A trade agreement can improve income. A proposal for peace or alliance needs the other side’s agreement. If you are watching a Strategist game, the bot plays the selected nation.
 
-**Fleet orders (Unit map → Fleet)**: Supply fleet; Repair fleet (only at one of your cities, uses its moves); Transfer ships; Split fleet; Join fleets; Scuttle fleet (asks first). None of the split, transfer or scuttle orders work while the fleet carries an army.
+## Tactical battles
 
-**City orders (Unit map → City)**: Fortify city adds fortification points, up to 10 a week; the cost is the population in thousands times the points. Not possible under siege.
+A field battle can open the tactical board when your army attacks or defends. Sieges and naval fights resolve on the campaign map. Quick results skip the board.
 
-## Battles
+1. Place your units in the deployment area. Put infantry between enemy troops and your archers.
+2. Select a unit and a destination. To engage in melee, select an adjacent enemy as its target.
+3. In the browser, choose **Shoot** and select an enemy in range. On desktop, right-click the enemy. Check shots remaining before moving a ranged unit.
+4. Choose **End half-round** when you have issued your orders. Check casualties and morale before committing the next line.
+5. Choose **Computer general** to delegate the battle. You can also play through the fight yourself and read the result before returning to the map.
 
-Sieges and sea battles resolve instantly. A field battle (army against army) with your nation on either side opens the tactical battle board, including when the computer attacks you.
+## Watch a Strategist campaign
 
-**Sieges.** Your army's strength is set against the city's defence (loyalty, fortification and population); archers count triple. A **Battle Result** window gives both totals, casualties and the city's loyalty, fortification and population before and after. A failed siege still wears the city down: our first attack on Felsina fell short 20,720 to 34,050 but cut its fortification from 68% to 65%. Battle Result closes only with its **Close** button, not Esc.
+[Watch Macedonia with tactical battles](https://diegoami.github.io/imperial_conquest_2/play/?demo=macedonia&show-battles=on). Showcases use selected starts. Changing rules, information or the chosen nation can change the outcome.
 
-**The tactical battle.** A 14 × 12 board. The defender places first, then the attacker; then the sides take turns (half-rounds), and melee is resolved at the end of the moving side's half-round.
+![Strategist playback controls and settings in the browser](observer.png)
 
-![The tactical board: Rome (purple) against Gaul (red)](v062-usability/tactical-battle.png)
+**Browser.** Choose **Watch Strategist demo**. Pause while you open **Settings**. Enable **Show Strategist’s battles** to watch the selected nation’s next field battle. The default runs tactical combat offscreen. The counter includes battles between other nations. Increase seconds between turns with **+** to slow the campaign. Change **Battle speed** separately. Drag a panel by its grip or use **−** in its header to minimize it.
 
-1. **Place.** Click one of your units, then an empty cell in your zone: the attacker's first three rows or the defender's last three. Press the hourglass when done.
-2. **Move.** Click a unit, then a cell. Wait for each move to finish before clicking again: clicks during the animation are ignored.
-3. **Melee.** Click an enemy with your unit selected to set it as the target; the fight happens at the end of your half-round.
-4. **Shoot.** Right-click an enemy within range: light infantry and light cavalry reach 1 cell, archers 2. Heavy infantry and heavy cavalry cannot shoot.
-5. **End the half-round** with the hourglass.
+**Desktop.** Choose **Watch Strategist**, a civilization and **Watch campaign**. For recording, select **Start paused for recording**. Under **Strategist**, adjust **Campaign speed** and **Battle speed** separately. Uncheck **Show playback toolbar** to make room for the map.
 
-The right-hand panel shows the selected unit (troops, quality, morale, moves, shots) and the current exchange, for example "ROME #0 1st Foot Battalion SHOOTS AT GAUL #21 Spanish — TROOP LOSSES 34". In the outline colours, cyan marks the unit acting, orange its target and gold your selection.
+**Which rules are being used?** Live tactical play pairs Strategist v3 with Focus v3. Guard helps protect recruiting and ferry parties and checks exposure after sieges. Historical showcases can use earlier decisions. Enable **Player reports** to limit the bot to estimates from visible information. For the original handling of other nations, choose **Formula** for computer versus computer and enable **Repeat interrupted AI turn**. Changing these options restarts the demo. Choosing quick results for the Strategist’s own battles also switches campaign planning to v2.
 
-Toolbar, left to right: Unit moves, Friendly units, Enemy units, Cancel selection, **End turn** (half-round), Change pauses, **Computer general** (the computer fights your side; click the side panel to take back control), **Surrender**. Save and Save As sit above the panel.
+## Save and resume
 
-The board cannot be closed: a battle ends when one side is routed or surrenders. A unit routs when its troops fall below a twenty-fifth of a battalion or its morale reaches 19.
+**Browser.** Use **Save** for a local copy. Use **Export save** to download a JSON file before moving to another browser or clearing site data. From the start screen, open the load menu and choose **Import save file** to bring in a compatible desktop or browser save. The campaign must be in the browser catalog.
 
-**Battle ended.** The report compares each side by unit type at the start and end, then lists casualties, routed units, unity changes, captured talents and supplies, and the loser's fate. Under Classical Faithful the beaten army is removed. In our test the computer general won a fight at 1 to 2 odds: 21,801 Romans destroyed a Gaulish army of 43,263, finishing with 5,937 men.
+**Windows.** Use **File → Save** during normal play. Look in `Documents\Open Imperial Conquest\saves`. The desktop copies older saves there without overwriting existing files. Keep a separate copy before trying a conversion.
 
-![Battle ended report](v062-usability/battle-ended.png)
+**Original game saves.** Desktop import of 1996 SAV files requires a locally configured `assets.local.ini` and uses Classical Mediterranean with Classical Faithful rules. Desktop can export compatible campaigns to SAV. Use native saves for the other campaigns.
 
-## Diplomacy
+## Further reading
 
-**Strategy → International relations** lists every nation with your current relation (Peace, Trade, Alliance, War, or a cooldown) and four buttons. A greyed button is not available for that nation.
-
-![International relations at the start of a Roman game](v062-usability/diplomacy.png)
-
-| Button | Available when | Effect |
-| --- | --- | --- |
-| Declare War | Not already at war | Immediate, **no confirmation**. War spreads one step: declaring on Thracia also put Rome at war with Thracia's ally Dacia. |
-| Make Peace | At war, trading or allied | Proposes peace (ends a trade or alliance). The nation may refuse. |
-| Ally | Not at war, not already allied | Proposes an alliance. The AI allies only against a common enemy. |
-| Trade | Not at war, not already trading | Proposes trade. A nation trades with at most 3 partners. |
-
-Answers appear only in the status lines under the map, for example "'Carthage' already trades with 3 nations" or "'Gaul' does not want to make peace at this time". Breaking a deal leaves a cooldown before relations can improve again (8 points after a broken trade, 24 after a broken alliance, 18 after a war), which thaws by about one point a season. Attacking a nation you are at peace with declares war automatically.
-
-After a battle the loser may offer peace: an **Offer of peace** window with Yes and No. An unanswered offer lapses at your next End turn. A trade or alliance offered to you shows as "Pending offer from …" with **Accept Offer** in this dialog.
-
-## Rules quick reference
-
-**Calendar.** Each turn advances the week by 2 (weeks 1, 3, 5, 7, 9, 11), so there are 6 turns a season and 24 a year. The game starts in Week 1, Spring 270 BC and ends in 250 BC. Money is billed once a season ("per quarter").
-
-**Units** (the same in both rulesets; recruit cost and upkeep are talents per 200 troops):
-
-| Type | Board moves | Full battalion | Shots | Range | Recruit cost | Upkeep / quarter | Battle weight |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Light infantry | 4 | 15,000 | 7 | 1 | 2 | 1 | 20 |
-| Heavy infantry | 2 | 6,000 | 0 | – | 20 | 2 | 100 |
-| Archers | 4 | 3,500 | 25 | 2 | 4 | 1 | 40 |
-| Light cavalry | 6 | 7,000 | 9 | 1 | 15 | 3 | 60 |
-| Heavy cavalry | 5 | 2,500 | 0 | – | 30 | 4 | 120 |
-
-An army holds at most 20 units and 100,000 troops. Heavy units barely suffer from missiles; light infantry and archers suffer most.
-
-**Economy.** Tax income = tax base × rate, with the rate from 0% to 40%. Each season the treasury pays regular units and ships (3 talents per ship); mercenaries are paid from their army's own purse. Unity changes each season by 25 − tax/2 − mobilization/5, within 300 to 990, so taxes above about 50 − mobilization/2.5 make it fall. Very low unity, or debt below the limit, can cost you your throne. The treasury may go down to −20,000.
-
-**Supply.** An army can carry 1 ton per 100 troops and eats supply every turn (more in winter). Refill with Supply army next to your own city (free) or a friendly city (1 talent per 5 t). Below 10% supply, the army loses a move.
-
-**Fleets.** Ships cost 10 talents, 10 to 100 per order, and carry 500 troops each. Storms damage fleets; a fleet whose condition drops below 40 sinks, so repair it in port.
-
-## Winning and losing
-
-You win by holding every one of the map's 334 cities (Classical Faithful), or every city of every nation you are at war with (Improved). Your reign ends early in any of these ways:
-
-- **Time runs out** in 250 BC, twenty years after the start.
-- **Your nation is conquered**: you lose your last city.
-- **You are overthrown for unpopularity** when unity collapses.
-- **You are deposed for not paying the army.**
-
-When your game ends, the **End of Game** window says why ("Your nation has been conquerred by Greece" keeps the original's spelling), how many years you ruled, and your population, cities and treasury at the start and at the end. **Main menu** leaves; **View map** lets you look on, but no further orders are accepted.
-
-A nation is not safe if you only sit tight. In a full test game where Rome gave no orders, both Roman armies were gone within two years. Rome kept 19–24 cities for a decade while 30,000 talents piled up unspent, then fell to 12 cities by 256 BC, briefly recovered to 18, and was conquered by Greece in Spring 253 BC.
-
-## Saving, loading, settings and diagnostics
-
-**Save.** The disk icon or **File → Save** writes to the file you loaded or last saved; a new game's first save is named `classical-mediterranean-turn-<N>.json`. **Save As** lets you pick a name ending in `.json`. The top bar confirms "Saved to …". There is **no autosave**, and leaving a game (File → New, Open or Close, or closing the window) does not offer to save, so save before you leave. You can also save in the middle of a tactical battle with its own Save buttons.
-
-**Where files go** (the folder is named after the project, "Imperial Conquest 2 Map Viewer"):
-
-| System | Folder |
-| --- | --- |
-| Windows | `%APPDATA%\Godot\app_userdata\Imperial Conquest 2 Map Viewer\` |
-| Linux | `~/.local/share/godot/app_userdata/Imperial Conquest 2 Map Viewer/` |
-
-Saves are in `saves/`, logs in `logs/`.
-
-**Load.** Main menu → **Load** (or File → Open) lists the saves in the `saves` folder, newest first, as "file — scenario, turn N"; press **Continue** on one. **Browse…** opens any `.json` save, or a `.sav` from the original game (imported under Classical Faithful; it is never overwritten).
-
-**Settings** (main menu). They last until you quit and are not stored:
-
-- **Asset pack**: `authored` (default) or `placeholder` art; applies to the next game you start or load.
-- **Sound**: on or off.
-- **Battle pauses**: how long the tactical board waits after a shot (0–3 s, default 1) and after an attack (0–3 s, default 2). Lower them to speed up battles, especially with the computer general. The battle's own **Change pauses** button sets the same values.
-
-**Diagnostics.** The game keeps a local journal of what happened: screens, commands, saves, battles and errors. It is in `logs/diagnostics/journal-*.jsonl` (five files of up to 1 MB each), with Godot's own log in `logs/godot.log`. Nothing is sent anywhere. If the game freezes or crashes, copy the whole `logs` folder **before** restarting it and attach it to your bug report.
-
-## Mouse and keyboard reference
-
-| Input | Strategic map | Tactical board |
-| --- | --- | --- |
-| Left click own marker | Select it | Select the unit |
-| Left click empty tile | Move the selected army or fleet there | Place (setup) or move the selected unit |
-| Left click adjacent enemy | Attack or besiege | Set it as the melee target |
-| Right click | City: mercenaries on offer; army or fleet: its unit list | Enemy: shoot at it; own unit: clear its target |
-| Mouse wheel | Zoom in or out at the cursor | – |
-| Left drag | Pan the map | – |
-| Click the minimap | Jump there | – |
-| Esc | Clear the selection; skip the movement replay; close most dialogs or answer No | – (the board has no Esc) |
-| Shift+X | Cancel selection | – |
-| F12 | Hide or show the side column | – |
-| Page Up / Page Down | Taxation ±5%; Recruit unit ±1,000 troops; Build fleet ±10 ships | – |
-
-The Battle Result window does not close with Esc; use its Close button. Help → Show hints turns all tooltips on or off.
-
-## Known limitations in v0.6.2
-
-- One human player per new game. Hotseat play works only from a save that already has several human nations (made with the CLI).
-- No choice of scenario, map, seed, difficulty or game length; the two smaller scenarios are reachable only from the CLI.
-- Two of the three AI sliders have no effect under Classical Faithful; the Improved ruleset's 150-turn score limit is not checked.
-- Field battles involving you are always fought on the tactical board; there is no "resolve instantly" option.
-- Join and Transfer use the neighbouring army the game picks; you cannot choose.
-- No names or tooltips on the map, no autosave, and settings are forgotten when you quit.
-- Some original spellings are kept on purpose: "conquerred", "suuplies", "End turn ?".
-- The graphics hang reported before this release (issue #1261) is not confirmed fixed; v0.6.2 adds the diagnostics journal to catch it.
-- [v062-usability-test.md](v062-usability-test.md) lists the problems found while playing.
+See the [desktop and browser playback guide](docs/strategy/live-observer.md), [player reports](docs/strategy/player-reports.md) and [release notes and known issues](https://github.com/diegoami/imperial_conquest_2/releases/tag/v0.14.0). The [archived v0.6.2 manual](docs/investigations/v062-user-manual.md) preserves the older controls and illustrations.
